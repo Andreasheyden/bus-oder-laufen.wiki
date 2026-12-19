@@ -1,0 +1,43 @@
+### Die App findet meinen Standort nicht
+
+Ohne Standort kann die App nichts berechnen. Erlaube ihn auf dem iPhone in den Einstellungen unter „Bus oder laufen?“, in der Web-App in den Einstellungen deines Browsers.
+
+### „Du bist gerade nicht in der Nähe von …“
+
+Du bist mehr als 60 Kilometer vom Zentrum der gewählten Stadt entfernt. Tipp oben auf den Stadtnamen und wähle die passende Stadt.
+
+### „Echtzeitdaten … sind gerade nicht verfügbar“
+
+Der Verkehrsbetrieb oder der Fahrplandienst liefert gerade keine Live-Daten. Je nach Störung zeigt die App die Zeiten aus dem Fahrplan, oder die Verbindungen fehlen kurz ganz. Sie versucht es von selbst weiter, zuerst nach 20 Sekunden, später alle zwei Minuten.
+
+### Warum soll ich laufen, obwohl die Bahn gleich schnell ist?
+
+Bis zu zwei Minuten Unterschied zählen als Gleichstand. Dann empfiehlt die App den einfacheren Weg: erst zu Fuß, dann mit dem Rad. So musst du auf nichts warten.
+
+### Warum fehlt die Warnung „Zu spät“?
+
+Sie erscheint nur, wenn deine Schule das Ziel ist und du den Schulbeginn eingetragen hast. Außerdem zeigt die App sie nur an Schultagen, von drei Stunden vor bis 30 Minuten nach Schulbeginn.
+
+### Die App warnt, obwohl ich frei habe
+
+Ferien und Feiertage der vier Bundesländer sind bis Sommer 2030 eingebaut. Bewegliche Ferientage legt jede Schule selbst fest, die kennt die App nicht.
+
+### Ich finde meine Schule nicht
+
+In der Liste stehen Gymnasien, Real-, Haupt-, Gesamt- und ähnliche Schulen. Andere Schulen kannst du unter „Anderes Ziel“ mit ihrer Adresse eingeben. Die Warnung „Zu spät“ gibt es dafür allerdings nicht.
+
+### Warum fehlt mein Zug?
+
+Die App vergleicht Busse, Straßenbahnen, U- und S-Bahnen und Regionalzüge. Fernzüge lässt sie weg.
+
+### Die Web-App merkt sich meine Adresse nicht
+
+Im privaten Modus erlauben manche Browser das Speichern nicht. Öffne die Seite dann in einem normalen Fenster.
+
+### Gibt es eine Android-App?
+
+Nein. Auf Android-Geräten kannst du die [Web-App](https://andreasheyden.github.io/bus-oder-laufen/) im Browser nutzen.
+
+### Kostet die App etwas?
+
+Nein. Sie ist kostenlos, ohne Werbung und nicht kommerziell.
