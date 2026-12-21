@@ -14,6 +14,10 @@ Der Verkehrsbetrieb oder der Fahrplandienst liefert gerade keine Live-Daten. Je 
 
 Bis zu zwei Minuten Unterschied zählen als Gleichstand. Dann empfiehlt die App den einfacheren Weg: erst zu Fuß, dann mit dem Rad. So musst du auf nichts warten.
 
+### Warum schlägt die App am Wochenende nicht die Schule vor?
+
+An Wochenenden, Feiertagen und in den Ferien deines Bundeslands geht der Vorschlag immer nach Hause. Zur Schule rechnest du trotzdem mit einem Tipp auf ihren Knopf.
+
 ### Warum fehlt die Warnung „Zu spät“?
 
 Sie erscheint nur, wenn deine Schule das Ziel ist und du den Schulbeginn eingetragen hast. Außerdem zeigt die App sie nur an Schultagen, von drei Stunden vor bis 30 Minuten nach Schulbeginn.
@@ -36,7 +40,11 @@ Im privaten Modus erlauben manche Browser das Speichern nicht. Öffne die Seite 
 
 ### Gibt es eine Android-App?
 
-Nein. Auf Android-Geräten kannst du die [Web-App](https://andreasheyden.github.io/bus-oder-laufen/) im Browser nutzen.
+Nein. Auf Android-Geräten kannst du die [Web-App](https://www.busoderlaufen.de/) im Browser nutzen.
+
+### Wie erreiche ich euch?
+
+Tipp in der App ganz unten auf „Feedback“. Es öffnet sich eine E-Mail an uns. Weitere Angaben stehen im [Impressum](https://www.busoderlaufen.de/impressum.html).
 
 ### Kostet die App etwas?
 

@@ -1,14 +1,18 @@
-Der Programmcode steht unter der [MIT-Lizenz](https://github.com/andreasheyden/bus-oder-laufen/blob/main/LICENSE). Ausgenommen sind das Logo des Apostel-Gymnasiums und die Daten der [Quellen](https://github.com/andreasheyden/bus-oder-laufen/wiki/Daten-und-Quellen).
+Der Programmcode steht unter der [MIT-Lizenz](https://github.com/andreasheyden/bus-oder-laufen/blob/main/LICENSE). Ausgenommen sind die Logos des Apostel-Gymnasiums und der Erzbischöflichen Liebfrauenschule Köln, die den Schulen gehören, und die Daten der [Quellen](https://github.com/andreasheyden/bus-oder-laufen/wiki/Daten-und-Quellen).
 
 ## Aufbau
 
 | Datei | Inhalt |
 |---|---|
 | `index.html` | die ganze Web-App: Oberfläche, Stile und Logik |
-| `schulen.json` | Schulen der vier Städte, gleichlautend auch in `ios-app/src` |
+| `hilfe.html`, `ueber.html`, `datenschutz.html`, `impressum.html` | die übrigen Seiten, auf die auch die iPhone-App verweist |
+| `schulen.json` | Schulen der vier Städte, gleichlautend auch in `ios-app/src`. `l` nennt das Logo, falls es eins gibt |
+| `zahlen.php` | anonymer Zähler für Tagessummen |
+| `.htaccess` | Regeln für den Webserver: Weiterleitungen, Kompression, Sicherheit |
+| `.github` | Hochladen, Überwachen der Dienste und die Tests dazu |
 | `ios-app/App.js` | Startseite der iPhone-App |
 | `ios-app/src/logik.js` | Fahrplan, Wege, Empfehlung, Wetter, Schulzeiten und Ferien, bewusst ohne React |
-| `ios-app/src/Einfuehrung.js`, `Auswahl.js`, `UeberApp.js` | Einführung, Auswahlfenster und Hilfe |
+| `ios-app/src/Einfuehrung.js`, `Auswahl.js`, `UeberApp.js` | Einführung, Auswahlfenster und „Über die App“ |
 | `ios-app/src/erinnerung.js` | Mitteilung ans Losgehen |
 | `ios-app/src/widget.js`, `widgetplan.js` | Widget |
 | `ios-app/src/speicher.js`, `standort.js` | Speichern auf dem Gerät und Ortung |
@@ -29,6 +33,12 @@ npx expo run:ios
 ```
 
 Widget und Siri brauchen einen eigenen Build, in Expo Go fehlen sie. Trag für eigene Builds in `app.json` eine eigene Bundle-ID, App-Gruppe und EAS-Projekt-ID ein.
+
+## Hochladen und Überwachen
+
+- **Hochladen:** Jede Änderung der Website auf `main` geht automatisch per SFTP zum Webspace. Vorher läuft ein Test des Zählers, danach vergleicht der Ablauf die Dateien online. Ist die Website danach nicht erreichbar, spielt er die vorige `.htaccess` zurück.
+- **Überwachen:** Tagsüber prüft ein zweiter Ablauf alle 30 Minuten Website, Fahrplan, Live-Daten, Wetter und Zähler. Bei einer Störung schlägt er fehl, und GitHub schickt eine E-Mail. Dieselbe Störung meldet er höchstens alle sechs Stunden.
+- **Frühere Adresse:** `andreasheyden.github.io/bus-oder-laufen` leitet auf www.busoderlaufen.de weiter. GitHub Pages muss eingeschaltet bleiben, weil ältere Fassungen der App darauf verweisen.
 
 ## Städte, Schulen und Ferien
 

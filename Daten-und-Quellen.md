@@ -1,4 +1,4 @@
-Diese Seite ist ein Überblick. Verbindlich ist die [Datenschutzerklärung](https://andreasheyden.github.io/bus-oder-laufen/datenschutz.html).
+Diese Seite ist ein Überblick. Verbindlich ist die [Datenschutzerklärung](https://www.busoderlaufen.de/datenschutz.html).
 
 ## Was auf deinem Gerät bleibt
 
@@ -6,7 +6,11 @@ Diese Seite ist ein Überblick. Verbindlich ist die [Datenschutzerklärung](http
 - Deine Einstellungen, zum Beispiel Stadt, Schulbeginn und „Fahrrad dabei“
 - Die letzten 15 Störungen mit Uhrzeit, Stadt und Art des Fehlers, ohne Standort und Ziel
 
-Es gibt kein Nutzerkonto, keine Statistik und keinen eigenen Server.
+Es gibt kein Nutzerkonto und keine Cookies.
+
+## Was gezählt wird
+
+Die Website zählt anonyme Tagessummen: wie oft sie geöffnet wird, wie viele Vergleiche und Routenabfragen sie macht und wie oft Fahrplan, Live-Daten oder Wetter dabei ausfallen. Standort, Ziel, Schule und IP-Adresse gehören nicht dazu. Die iPhone-App zählt nicht mit.
 
 ## Was die App abfragt
 
@@ -14,10 +18,10 @@ Es gibt kein Nutzerkonto, keine Statistik und keinen eigenen Server.
 |---|---|---|
 | [Transitous](https://transitous.org/) | Fahrplan, Echtzeit, Wege und Adresssuche | Standort, Ziel, Uhrzeit und der Text in der Adresssuche |
 | [Open-Meteo](https://open-meteo.com/) | Wetter | Standort, auf etwa einen Kilometer gerundet |
-| WhatsApp | nur wenn du auf „Bescheid geben“ tippst | der fertige Text, nie deine Adresse |
+| WhatsApp | nur wenn du auf „Per WhatsApp Bescheid geben“ tippst | der fertige Text, nie deine Adresse |
 | Google Maps | nur wenn du den Link antippst | Koordinaten der Haltestelle oder des Ziels |
 
-Technisch bedingt sehen diese Dienste auch deine IP-Adresse, bei der Web-App außerdem GitHub, denn dort liegt die Seite.
+Technisch bedingt sehen diese Dienste auch deine IP-Adresse, bei der Web-App außerdem STRATO, denn dort liegt die Seite.
 
 ## Quellen
 

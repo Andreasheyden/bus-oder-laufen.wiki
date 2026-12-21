@@ -7,19 +7,20 @@ Diese Anleitung gilt für die Web-App und die iPhone-App. Wo sie sich unterschei
 3. Trag deine Adresse und deine Schule ein. Beides ist freiwillig und lässt sich später ändern. Bist du gerade zu Hause, genügt ein Tipp auf „📍 Ich bin gerade zu Hause“.
 4. Nur auf dem iPhone: Erlaube Mitteilungen, wenn dich die App ans Losgehen erinnern soll.
 
-Danach genügt es, die App zu öffnen. Bist du zu Hause, schlägt sie den Weg zur Schule vor, sonst den Weg nach Hause.
+Danach genügt es, die App zu öffnen. Bist du an einem Schultag zu Hause, schlägt sie den Weg zur Schule vor, sonst den Weg nach Hause.
 
 ## Die Empfehlung lesen
 
-- **Empfehlung:** Ganz oben steht, womit du am schnellsten da bist, zum Beispiel „Nimm die Bahn 18“, „Nimm das Rad“ oder „Lauf los“.
+- **Empfehlung:** Ganz oben steht, womit du am schnellsten in der Schule oder zu Hause bist, zum Beispiel „Nimm die Bahn 18“, „Nimm das Rad“ oder „Lauf los“.
 - **Losgehen in:** Der Countdown zeigt, wann du zur Haltestelle aufbrechen musst. Eine Minute Puffer an der Haltestelle ist in der Regel eingerechnet.
-- **Ankunftszeiten:** Die Felder darunter zeigen, wann du mit welchem Weg ankommst. Das empfohlene Feld ist golden.
+- **Ankunftszeiten:** Die Felder darunter zeigen, wann du mit welchem Weg ankommst. Der empfohlene Weg ist golden und steht vorn, danach geht es nach der Ankunft.
 - **Karten:** Ein Tipp auf eine Karte zeigt jeden Schritt in Minuten, die nächste Abfahrt und einen Link zu Google Maps.
 - **↻ oben rechts** bestimmt deinen Standort neu und rechnet noch einmal. Solange die App offen ist, frischt sie die Zeiten etwa alle zwei Minuten selbst auf.
 
 ## Ziele
 
 - **Nach Hause** und deine **Schule** sind einen Tipp entfernt.
+- **Schulen oben in der Liste:** In Köln stehen das Apostel-Gymnasium und die Erzbischöfliche Liebfrauenschule zuerst. Über das Zahnrad neben einer Schule heftest du andere an oder löst sie wieder.
 - **Anderes Ziel:** Gib eine beliebige Adresse ein. Deine letzten drei Ziele je Stadt merkt sich die App.
 - **Löschen:** Tipp oben auf den Stadtnamen und dann auf das Zahnrad.
 
@@ -33,15 +34,15 @@ Schalte unten „🚲 Fahrrad dabei“ ein. Dann vergleicht die App auch den Weg
 
 ## Wetter
 
-Beim Fußweg und beim Rad steht das aktuelle Wetter. Kann es vor deiner Ankunft regnen oder schneien, zeigt ein farbiger Hinweis die ungefähre Uhrzeit.
+Beim Fußweg und beim Rad steht das aktuelle Wetter. Kann es vor deiner Ankunft regnen oder schneien, zeigt ein farbiger Hinweis die ungefähre Uhrzeit. Zu Fuß erinnert er an Schirm oder Jacke, mit dem Rad an eine Regenjacke.
 
 ## Bescheid geben
 
-„💬 Bescheid geben“ öffnet WhatsApp mit einem fertigen Text, zum Beispiel:
+„💬 Per WhatsApp Bescheid geben“ steht neben der Empfehlung und öffnet WhatsApp mit einem fertigen Text, zum Beispiel:
 
 > Ich mache mich auf den Weg nach Hause. Bahn 18 ab Neumarkt um 13:32, Ankunft etwa 13:44.
 
-Du wählst aus, wer ihn bekommt, und schickst ihn selbst ab. Mit „Teilen“ geht das auch über andere Apps. Deine Adresse steht nie im Text.
+Du wählst aus, wer ihn bekommt, und schickst ihn selbst ab. Deine Adresse steht nie im Text.
 
 ## Nur auf dem iPhone
 

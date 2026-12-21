@@ -1,10 +1,10 @@
 # Bus oder laufen?
 
-Lohnt sich das Warten auf den Bus, oder bist du zu Fuß oder mit dem Fahrrad schneller? „Bus oder laufen?“ vergleicht die Ankunftszeiten und gibt dir eine klare Empfehlung. Die App funktioniert in Berlin, Frankfurt, Köln und Stuttgart und kennt den Weg nach Hause und zur Schule.
+Womit bist du am schnellsten in der Schule? „Bus oder laufen?“ vergleicht Bus und Bahn mit dem Fußweg und auf Wunsch mit dem Fahrrad und gibt dir eine klare Empfehlung. Die App funktioniert in Berlin, Frankfurt, Köln und Stuttgart und kennt den Weg nach Hause und zur Schule.
 
-**[Web-App öffnen](https://andreasheyden.github.io/bus-oder-laufen/)**, sie läuft ohne Installation im Browser.
+**[Web-App öffnen](https://www.busoderlaufen.de/)**, sie läuft ohne Installation im Browser. Kurze Antworten gibt die [Hilfe](https://www.busoderlaufen.de/hilfe.html).
 
-Die iPhone-App wird gerade getestet und ist noch nicht im App Store.
+Die iPhone-App ist in Vorbereitung und noch nicht im App Store.
 
 ## In diesem Wiki
 
@@ -21,12 +21,11 @@ Die iPhone-App wird gerade getestet und ist noch nicht im App Store.
 | Countdown „Losgehen in“ | ja | ja |
 | Warnung „Zu spät“ an Schultagen | ja | ja |
 | Wetter und Regenhinweis | ja | ja |
-| „Bescheid geben“ per WhatsApp | ja | ja |
-| „Teilen“ über andere Apps | wenn der Browser es kann | ja |
+| Per WhatsApp Bescheid geben | ja | ja |
 | Erinnerung ans Losgehen | nein | ja |
 | Widget | nein | ja |
 | Siri | nein | ja |
 
 ## Kontakt
 
-Fehler gefunden oder eine Idee? Schreib ein [Issue](https://github.com/andreasheyden/bus-oder-laufen/issues). Issues sind öffentlich, lass deine Adresse, deine Schule und andere private Angaben also bitte weg. Weitere Kontaktdaten stehen im [Impressum](https://andreasheyden.github.io/bus-oder-laufen/impressum.html).
+Fehler gefunden oder eine Idee? Tipp in der App ganz unten auf „Feedback“, dann öffnet sich eine E-Mail an uns. Mit einem GitHub-Konto kannst du auch ein [Issue](https://github.com/andreasheyden/bus-oder-laufen/issues) schreiben. Issues sind öffentlich, lass deine Adresse, deine Schule und andere private Angaben dort bitte weg. Weitere Kontaktdaten stehen im [Impressum](https://www.busoderlaufen.de/impressum.html).

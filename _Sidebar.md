@@ -5,4 +5,4 @@
 - [Daten und Quellen](https://github.com/andreasheyden/bus-oder-laufen/wiki/Daten-und-Quellen)
 - [Entwicklung](https://github.com/andreasheyden/bus-oder-laufen/wiki/Entwicklung)
 
-[Web-App öffnen](https://andreasheyden.github.io/bus-oder-laufen/)
+[Web-App öffnen](https://www.busoderlaufen.de/) · [Hilfe](https://www.busoderlaufen.de/hilfe.html)
