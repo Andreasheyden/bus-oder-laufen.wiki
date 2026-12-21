@@ -6,6 +6,7 @@ Der Programmcode steht unter der [MIT-Lizenz](https://github.com/andreasheyden/b
 |---|---|
 | `index.html` | die ganze Web-App: Oberfläche, Stile und Logik |
 | `hilfe.html`, `ueber.html`, `datenschutz.html`, `impressum.html` | die übrigen Seiten, auf die auch die iPhone-App verweist |
+| `app.html`, `app-*` | Seite über die iPhone-App mit Link zum App Store und ihre Bilder |
 | `schulen.json` | Schulen der vier Städte, gleichlautend auch in `ios-app/src`. `l` nennt das Logo, falls es eins gibt |
 | `zahlen.php` | anonymer Zähler für Tagessummen |
 | `.htaccess` | Regeln für den Webserver: Weiterleitungen, Kompression, Sicherheit |
