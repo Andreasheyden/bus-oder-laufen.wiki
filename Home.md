@@ -4,7 +4,7 @@ Womit bist du am schnellsten in der Schule? „Bus oder laufen?“ vergleicht Bu
 
 **[Web-App öffnen](https://www.busoderlaufen.de/)**, sie läuft ohne Installation im Browser. Kurze Antworten gibt die [Hilfe](https://www.busoderlaufen.de/hilfe.html).
 
-Die iPhone-App ist in Vorbereitung und noch nicht im App Store.
+**[App für iPhone laden](https://apps.apple.com/de/app/bus-oder-laufen/id6849192961)**, kostenlos im App Store und mit Widget, Erinnerung ans Losgehen und Siri. Mehr dazu auf der [App-Seite](https://www.busoderlaufen.de/app).
 
 ## In diesem Wiki
 

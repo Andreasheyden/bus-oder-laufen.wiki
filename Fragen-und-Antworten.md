@@ -44,7 +44,7 @@ Nein. Auf Android-Geräten kannst du die [Web-App](https://www.busoderlaufen.de/
 
 ### Wie erreiche ich euch?
 
-Tipp in der App ganz unten auf „Feedback“. Es öffnet sich eine E-Mail an uns. Weitere Angaben stehen im [Impressum](https://www.busoderlaufen.de/impressum.html).
+Tipp in der Web-App ganz unten auf „Feedback“. Es öffnet sich eine E-Mail an uns. Weitere Angaben stehen im [Impressum](https://www.busoderlaufen.de/impressum.html).
 
 ### Kostet die App etwas?
 
