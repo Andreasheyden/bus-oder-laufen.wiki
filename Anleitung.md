@@ -13,7 +13,7 @@ Danach genügt es, die App zu öffnen. Bist du an einem Schultag zu Hause, schl�
 
 - **Empfehlung:** Ganz oben steht, womit du am schnellsten in der Schule oder zu Hause bist, zum Beispiel „Nimm die Bahn 18“, „Nimm das Rad“ oder „Lauf los“.
 - **Losgehen in:** Der Countdown zeigt, wann du zur Haltestelle aufbrechen musst. Eine Minute Puffer an der Haltestelle ist in der Regel eingerechnet.
-- **Ankunftszeiten:** Die Felder darunter zeigen, wann du mit welchem Weg ankommst. Der empfohlene Weg ist golden und steht vorn, danach geht es nach der Ankunft.
+- **Ankunftszeiten:** Die Zeilen darunter zeigen, wann du mit welchem Weg ankommst. Der empfohlene Weg ist golden und steht oben, danach geht es nach der Ankunft.
 - **Karten:** Ein Tipp auf eine Karte zeigt jeden Schritt in Minuten, die nächste Abfahrt und einen Link zu Google Maps.
 - **↻ oben rechts** bestimmt deinen Standort neu und rechnet noch einmal. Solange die App offen ist, frischt sie die Zeiten etwa alle zwei Minuten selbst auf.
 
@@ -38,11 +38,13 @@ Beim Fußweg und beim Rad steht das aktuelle Wetter. Kann es vor deiner Ankunft 
 
 ## Bescheid geben
 
-„💬 Per WhatsApp Bescheid geben“ steht neben der Empfehlung und öffnet WhatsApp mit einem fertigen Text, zum Beispiel:
+Unter „Welchen Weg nimmst du?“ tippst du auf den Weg, den du nimmst. Anfangs ist die Empfehlung gewählt. Eine Sprechblase darunter, auf breiten Bildschirmen daneben, zeigt den fertigen Text für diesen Weg, zum Beispiel:
 
-> Ich mache mich auf den Weg nach Hause. Bahn 18 ab Neumarkt um 13:32, Ankunft etwa 13:44.
+> Ich mache mich auf den Weg nach Hause. Ich fahre mit der Bahn, Ankunft etwa 13:44.
 
-Du wählst aus, wer ihn bekommt, und schickst ihn selbst ab. Deine Adresse steht nie im Text.
+Der Knopf in der Sprechblase, hier „💬 Bahn 18 per WhatsApp senden“, öffnet WhatsApp mit diesem Text. Du wählst aus, wer ihn bekommt, und schickst ihn selbst ab. Deine Adresse steht nie im Text.
+
+In der iPhone-App steht „💬 Per WhatsApp Bescheid geben“ bis zum nächsten Update neben der Empfehlung und schickt immer den empfohlenen Weg, mit Linie, Haltestelle, Abfahrt und dem Namen der Schule.
 
 ## Nur auf dem iPhone
 
