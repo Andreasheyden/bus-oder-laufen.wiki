@@ -1,4 +1,4 @@
-Diese Anleitung gilt für die Web-App und die iPhone-App. Wo sie sich unterscheiden, steht es dabei. In Version 1.0 der iPhone-App sehen einige Stellen noch etwas anders aus: „Bescheid geben“ steht unter den Ankunftszeiten, und der Feedback-Knopf fehlt. Das nächste Update gleicht sie an.
+Diese Anleitung gilt für die Web-App und die iPhone-App. Wo sie sich unterscheiden, steht es dabei.
 
 ## Erste Schritte
 
