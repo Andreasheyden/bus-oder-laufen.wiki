@@ -1,6 +1,6 @@
 # Bus oder laufen?
 
-Womit bist du am schnellsten in der Schule? „Bus oder laufen?“ vergleicht Bus und Bahn mit dem Fußweg und auf Wunsch mit dem Fahrrad und gibt dir eine klare Empfehlung. Die App funktioniert in Berlin, Frankfurt, Köln und Stuttgart und kennt den Weg nach Hause und zur Schule.
+Womit bist du am schnellsten in der Schule? „Bus oder laufen?“ vergleicht Bus und Bahn mit dem Fußweg und auf Wunsch mit dem Fahrrad und gibt dir eine klare Empfehlung. Die App funktioniert in Berlin, Frankfurt, Köln und Stuttgart, im Browser auch in München, und kennt den Weg nach Hause und zur Schule.
 
 **[Web-App öffnen](https://www.busoderlaufen.de/)**, sie läuft ohne Installation im Browser. Kurze Antworten gibt die [Hilfe](https://www.busoderlaufen.de/hilfe.html).
 

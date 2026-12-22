@@ -28,7 +28,7 @@ Technisch bedingt sehen diese Dienste auch deine IP-Adresse, bei der Web-App au�
 - **Fahrplan, Echtzeit und Adresssuche:** [Transitous](https://transitous.org/sources/) mit den Daten der dort genannten Verkehrsbetriebe
 - **Karte und Wege:** © [OpenStreetMap-Mitwirkende](https://www.openstreetmap.org/copyright), ODbL
 - **Wetter:** [Open-Meteo](https://open-meteo.com/), CC BY 4.0
-- **Schulen:** amtliche Schulverzeichnisse von Berlin, Baden-Württemberg, Hessen und Nordrhein-Westfalen, zusammengeführt von [JedeSchule](https://jedeschule.codefor.de/), Auswahl und Schreibweise angepasst
-- **Schulferien:** Ferienordnungen derselben vier Länder, im Überblick bei der [Kultusministerkonferenz](https://www.kmk.org/service/ferienregelung/ferienkalender.html)
+- **Schulen:** amtliche Schulverzeichnisse von Berlin, Baden-Württemberg, Bayern, Hessen und Nordrhein-Westfalen, zusammengeführt von [JedeSchule](https://jedeschule.codefor.de/), Auswahl und Schreibweise angepasst
+- **Schulferien:** Ferienordnungen derselben fünf Länder, im Überblick bei der [Kultusministerkonferenz](https://www.kmk.org/service/ferienregelung/ferienkalender.html)
 
 Fahrplan-, Echtzeit- und Wetterdaten können unvollständig oder ungenau sein. Die App ist keine offizielle App eines Verkehrsunternehmens oder einer Schule.

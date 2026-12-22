@@ -24,7 +24,7 @@ Sie erscheint nur, wenn deine Schule das Ziel ist und du den Schulbeginn eingetr
 
 ### Die App warnt, obwohl ich frei habe
 
-Ferien und Feiertage der vier Bundesländer sind bis Sommer 2030 eingebaut. Bewegliche Ferientage legt jede Schule selbst fest, die kennt die App nicht.
+Ferien und Feiertage der fünf Bundesländer sind bis Sommer 2030 eingebaut. Bewegliche Ferientage legt jede Schule selbst fest, die kennt die App nicht.
 
 ### Ich finde meine Schule nicht
 

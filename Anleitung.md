@@ -2,7 +2,7 @@ Diese Anleitung gilt für die Web-App und die iPhone-App. Wo sie sich unterschei
 
 ## Erste Schritte
 
-1. Wähle deine Stadt: Berlin, Frankfurt, Köln oder Stuttgart.
+1. Wähle deine Stadt: Berlin, Frankfurt, Köln, München oder Stuttgart. München gibt es vorerst nur im Browser.
 2. Gib deinen Standort frei. Die App vergleicht die Wege ab dort, wo du gerade bist.
 3. Trag deine Adresse und deine Schule ein. Beides ist freiwillig und lässt sich später ändern. Bist du gerade zu Hause, genügt ein Tipp auf „📍 Ich bin gerade zu Hause“.
 4. Nur auf dem iPhone: Erlaube Mitteilungen, wenn dich die App ans Losgehen erinnern soll.
