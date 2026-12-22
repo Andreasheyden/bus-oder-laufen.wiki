@@ -32,7 +32,7 @@ In der Liste stehen Gymnasien, Real-, Haupt-, Gesamt- und ähnliche Schulen. And
 
 ### Warum fehlt mein Zug?
 
-Die App vergleicht Busse, Straßenbahnen, U- und S-Bahnen und Regionalzüge. Fernzüge lässt sie weg.
+Die App vergleicht Busse, Straßenbahnen, U- und S-Bahnen und Regionalzüge. Fernzüge lässt sie weg. Auch Fahrten, für die der Fahrplandienst offensichtlich falsche Zeiten liefert, zeigt sie nicht an. In der iPhone-App gilt das erst ab dem nächsten Update.
 
 ### Die Web-App merkt sich meine Adresse nicht
 
