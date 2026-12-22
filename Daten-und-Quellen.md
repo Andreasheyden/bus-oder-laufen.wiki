@@ -10,7 +10,7 @@ Es gibt kein Nutzerkonto und keine Cookies.
 
 ## Was gezählt wird
 
-Die Website zählt anonyme Tagessummen: wie oft sie geöffnet wird, wie viele Vergleiche und Routenabfragen sie macht und wie oft Fahrplan, Live-Daten oder Wetter dabei ausfallen. Standort, Ziel, Schule und IP-Adresse gehören nicht dazu. Die iPhone-App zählt nicht mit.
+Die Website zählt anonyme Tagessummen: wie oft sie geöffnet wird, wie viele Vergleiche und Routenabfragen sie macht und wie oft Fahrplan, Live-Daten oder Wetter dabei ausfallen, bei Fahrplan und Live-Daten auch je Stadt, die in der App gewählt ist. Standort, Ziel, Schule und IP-Adresse gehören nicht dazu. Die iPhone-App zählt nicht mit.
 
 ## Was die App abfragt
 
