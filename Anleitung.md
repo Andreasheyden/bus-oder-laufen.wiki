@@ -41,6 +41,8 @@ Tipp unten bei „🚲 Fahrrad“ auf „Dabei“. Dann vergleicht die App auch 
 
 Beim Fußweg und beim Rad steht das aktuelle Wetter. Kann es vor deiner Ankunft regnen oder schneien, zeigt ein farbiger Hinweis die ungefähre Uhrzeit. Zu Fuß erinnert er an Schirm oder Jacke, mit dem Rad an eine Regenjacke.
 
+Bei Schnee, Eisregen und Temperaturen bis 0 °C kann es glatt sein, ebenso bei Nässe nach einer Frostnacht. Dann empfiehlt die App Bus, Bahn oder den Fußweg und rät, mehr Zeit einzuplanen. Dein Rad steht zum Vergleich weiter in der Liste. Das gibt es vorerst nur im Browser.
+
 ## Bescheid geben
 
 Unter „Welchen Weg nimmst du?“ tippst du auf den Weg, den du nimmst. Anfangs ist die Empfehlung gewählt. Eine Sprechblase darunter, auf breiten Bildschirmen daneben, zeigt den fertigen Text für diesen Weg, zum Beispiel:

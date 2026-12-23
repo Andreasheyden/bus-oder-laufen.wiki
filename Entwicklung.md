@@ -8,7 +8,7 @@ Der Programmcode steht unter der [MIT-Lizenz](https://github.com/andreasheyden/b
 | `hilfe.html`, `datenschutz.html`, `impressum.html` | Seiten, auf die auch die iPhone-App verweist |
 | `ueber.html` | „Über die App“ im Browser |
 | `app.html`, `app-*` | Seite über die iPhone-App mit Link zum App Store und ihre Bilder |
-| `schulen.json` | Schulen der Städte. In `ios-app/src` fehlt München bis zum nächsten Update. `l` nennt das Logo, falls es eins gibt |
+| `schulen.json` | Schulen der Städte, dieselbe Datei liegt auch in `ios-app/src`. `l` nennt das Logo, falls es eins gibt |
 | `zahlen.php` | anonymer Zähler für Tagessummen |
 | `.htaccess` | Regeln für den Webserver: Weiterleitungen, Kompression, Sicherheit |
 | `.github` | Hochladen, Überwachen der Dienste und die Tests dazu |
@@ -20,7 +20,7 @@ Der Programmcode steht unter der [MIT-Lizenz](https://github.com/andreasheyden/b
 | `ios-app/src/speicher.js`, `standort.js` | Speichern auf dem Gerät und Ortung |
 | `ios-app/siri` | Siri-Kurzbefehl in Swift und das Expo-Plugin dazu |
 
-**Wichtig:** Die Rechenlogik gibt es zweimal. Dieselben Funktionen aus `ios-app/src/logik.js` stehen ohne `export` auch in `index.html`. Wer eine Seite ändert, ändert bitte auch die andere. Zurzeit ist `index.html` voraus: Schulbeginn je Wochentag, „Spätestens losgehen“ und KVB-Rad kommen mit dem nächsten Update in die iPhone-App.
+**Wichtig:** Die Rechenlogik gibt es zweimal. Dieselben Funktionen aus `ios-app/src/logik.js` stehen ohne `export` auch in `index.html`. Wer eine Seite ändert, ändert bitte auch die andere. Zurzeit ist `index.html` voraus: Die Regel für Glätte (kein Rad bei Schnee, Eisregen und Frost) fehlt in der App-Version 1.2.0 noch.
 
 ## Starten
 
@@ -39,7 +39,7 @@ Widget und Siri brauchen einen eigenen Build, in Expo Go fehlen sie. Trag für e
 ## Hochladen und Überwachen
 
 - **Hochladen:** Jede Änderung der Website auf `main` geht automatisch per SFTP zum Webspace. Vorher läuft ein Test des Zählers, danach vergleicht der Ablauf die Dateien online. Ist die Website danach nicht erreichbar, spielt er die vorige `.htaccess` zurück.
-- **Testseite:** Jede Änderung auf dem Zweig `dev` geht nach https://www.busoderlaufen.de/dev/, mit einer roten Leiste „Testversion“, ohne Zähler (dessen Test läuft aber schon mit) und für Suchmaschinen gesperrt. Dort werden neue Fassungen abgenommen, bevor sie auf `main` gehen. Mit einem Zusatz wie `?jetzt=2027-01-11T07:05` an der Adresse lässt sich dort die Uhr stellen, zum Beispiel um in den Ferien einen Schultag zu prüfen.
+- **Testseite:** Jede Änderung auf dem Zweig `dev` geht nach https://www.busoderlaufen.de/dev/, mit einer roten Leiste „Testversion“, ohne Zähler (dessen Test läuft aber schon mit) und für Suchmaschinen gesperrt. Dort werden neue Fassungen abgenommen, bevor sie auf `main` gehen. Mit einem Zusatz wie `?jetzt=2027-01-11T07:05` an der Adresse lässt sich dort die Uhr stellen, zum Beispiel um in den Ferien einen Schultag zu prüfen. Der Schalter „Debug-Modus“ in der Leiste setzt den Standort auf das Rathaus der gewählten Stadt.
 - **Überwachen:** Tagsüber prüft ein zweiter Ablauf Website, Fahrplan, Live-Daten, Wetter und Zähler. Geplant ist er alle 30 Minuten, GitHub lässt aber viele Läufe aus. Bei einer Störung schlägt er fehl, und GitHub schickt eine E-Mail. Zusätzlich schickt `zahlen.php` eine E-Mail, wenn die Web-App in einer Stunde fünf Ausfälle derselben Art meldet. Beide melden dieselbe Störung höchstens alle sechs Stunden.
 - **Frühere Adresse:** `andreasheyden.github.io/bus-oder-laufen` leitet auf www.busoderlaufen.de weiter. GitHub Pages muss eingeschaltet bleiben, weil ältere Fassungen der App darauf verweisen.
 

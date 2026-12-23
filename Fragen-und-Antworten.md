@@ -14,6 +14,10 @@ Der Verkehrsbetrieb oder der Fahrplandienst liefert gerade keine Live-Daten. Je 
 
 Bis zu zwei Minuten Unterschied zählen als Gleichstand. Dann empfiehlt die App den einfacheren Weg: erst zu Fuß, dann mit dem Rad. So musst du auf nichts warten.
 
+### Warum empfiehlt die App mein Rad nicht, obwohl es schneller wäre?
+
+Bei Schnee, Eisregen und Temperaturen bis 0 °C kann es glatt sein, ebenso bei Nässe nach einer Frostnacht. Dann empfiehlt die App Bus, Bahn oder den Fußweg. Wann du mit dem Rad da wärst, zeigt sie trotzdem. Wie glatt es auf deinem Weg wirklich ist, weiß sie nicht, plane also mehr Zeit ein. Den Hinweis gibt es vorerst nur im Browser.
+
 ### Warum schlägt die App am Wochenende nicht die Schule vor?
 
 An Wochenenden, Feiertagen und in den Ferien deines Bundeslands geht der Vorschlag immer nach Hause. Zur Schule rechnest du trotzdem mit einem Tipp auf ihren Knopf.
