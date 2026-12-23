@@ -21,16 +21,21 @@ Danach genügt es, die App zu öffnen. Bist du an einem Schultag zu Hause, schl�
 
 - **Nach Hause** und deine **Schule** sind einen Tipp entfernt.
 - **Schulen oben in der Liste:** In Köln stehen das Apostel-Gymnasium und die Erzbischöfliche Liebfrauenschule zuerst. Über das Zahnrad neben einer Schule heftest du andere an oder löst sie wieder.
-- **Anderes Ziel:** Gib eine beliebige Adresse ein. Deine letzten drei Ziele je Stadt merkt sich die App.
+- **Anderes Ziel:** Gib eine beliebige Adresse ein, zum Beispiel vom Sportverein. Deine letzten drei Ziele je Stadt merkt sich die App.
+- **Ändern:** Unter den beiden Knöpfen stehen „Zuhause ändern“ und „Schule ändern“. In der iPhone-App heißt es bis zum nächsten Update „Adresse ändern“.
 - **Löschen:** Tipp oben auf den Stadtnamen und dann auf das Zahnrad.
 
 ## Pünktlich zur Schule
 
-Tipp unten auf „⏰ Schulbeginn“ und wähle die Uhrzeit. An Schultagen siehst du dann, wie viele Minuten dir bis zum Schulbeginn bleiben. Jeder Weg, der zu spät ankommt, ist mit „Zu spät“ markiert. An Wochenenden, Feiertagen und in den Ferien deines Bundeslands bleibt die Warnung weg.
+Tipp unten bei „⏰ Schulbeginn“ auf „Eintragen“ und wähle die Uhrzeit, im Browser für jeden Wochentag einzeln. An Schultagen siehst du dann, wie viele Minuten dir bis zum Schulbeginn bleiben. Jeder Weg, der zu spät ankommt, ist mit „Zu spät“ markiert. An Wochenenden, Feiertagen und in den Ferien deines Bundeslands bleibt die Warnung weg.
+
+**Spätestens losgehen** gibt es vorerst nur im Browser. Der Kasten zeigt für jeden Weg, wann du spätestens losmusst, um fünf Minuten vor Schulbeginn da zu sein. Ab 12 Uhr steht dort schon der nächste Morgen, sofern du zu Hause bist und deine Schule als Ziel gewählt hast. Diese Zeiten kommen aus dem Fahrplan. Verspätungen kennt die App erst kurz vorher, schau also morgens noch einmal nach.
 
 ## Fahrrad
 
-Schalte unten „🚲 Fahrrad dabei“ ein. Dann vergleicht die App auch den Weg mit dem eigenen Rad. Zwei Minuten zum Auf- und Abschließen sind eingerechnet.
+Tipp unten bei „🚲 Fahrrad“ auf „Dabei“. Dann vergleicht die App auch den Weg mit dem eigenen Rad. Zwei Minuten zum Auf- und Abschließen sind eingerechnet. In der iPhone-App schaltest du bis zum nächsten Update „Fahrrad dabei“ ein.
+
+**Leihrad:** In Köln vergleicht die App auf Wunsch auch mit dem nächsten freien KVB-Rad, vorerst nur im Browser. Sie zählt alles zusammen: den Weg zum Rad, drei Minuten zum Ausleihen und Abgeben, die Fahrt und den Rest zu Fuß. Wo du es abgibst, steht auf der Karte des Leihrads. Ausleihen kannst du es bei nextbike, mit KVB-Abo oder Schülerticket sind ab 16 Jahren 30 Minuten je Fahrt frei.
 
 ## Wetter
 

@@ -22,6 +22,10 @@ An Wochenenden, Feiertagen und in den Ferien deines Bundeslands geht der Vorschl
 
 Sie erscheint nur, wenn deine Schule das Ziel ist und du den Schulbeginn eingetragen hast. Außerdem zeigt die App sie nur an Schultagen, von drei Stunden vor bis 30 Minuten nach Schulbeginn.
 
+### Warum fehlt „Spätestens losgehen“?
+
+Den Kasten gibt es vorerst nur im Browser. Er erscheint an Schultagen, wenn deine Schule das Ziel ist und du den Schulbeginn eingetragen hast. Den nächsten Morgen zeigt er ab 12 Uhr und nur, wenn du zu Hause bist. Wege, die nicht mehr rechtzeitig ankommen, stehen nicht darin.
+
 ### Die App warnt, obwohl ich frei habe
 
 Ferien und Feiertage der fünf Bundesländer sind bis Sommer 2030 eingebaut. Bewegliche Ferientage legt jede Schule selbst fest, die kennt die App nicht.
@@ -33,6 +37,14 @@ In der Liste stehen Gymnasien, Real-, Haupt-, Gesamt- und ähnliche Schulen. And
 ### Warum fehlt mein Zug?
 
 Die App vergleicht Busse, Straßenbahnen, U- und S-Bahnen und Regionalzüge. Fernzüge lässt sie weg. Auch Fahrten, für die der Fahrplandienst offensichtlich falsche Zeiten liefert, zeigt sie nicht an. In der iPhone-App gilt das erst ab dem nächsten Update.
+
+### Gibt es Leihräder auch in anderen Städten?
+
+Bisher vergleicht die App nur in Köln mit Leihrädern, und zwar mit dem KVB-Rad.
+
+### Kann ich die App dunkel stellen?
+
+Im Browser richtet sie sich nach deinem Gerät: Ist dort der Dunkelmodus eingeschaltet, ist auch die App dunkel. In der iPhone-App geht das erst ab dem nächsten Update.
 
 ### Die Web-App merkt sich meine Adresse nicht
 

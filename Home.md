@@ -20,6 +20,9 @@ Womit bist du am schnellsten in der Schule? „Bus oder laufen?“ vergleicht Bu
 | Vergleich von Bus, Bahn, Fußweg und Fahrrad | ja | ja |
 | Countdown „Losgehen in“ | ja | ja |
 | Warnung „Zu spät“ an Schultagen | ja | ja |
+| „Spätestens losgehen“ vor dem Schulbeginn | ja | noch nicht |
+| Leihräder in Köln (KVB-Rad) | ja | noch nicht |
+| Dunkelmodus | ja | noch nicht |
 | Wetter und Regenhinweis | ja | ja |
 | Per WhatsApp Bescheid geben | ja | ja |
 | Erinnerung ans Losgehen | nein | ja |
